@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Official website of the actor Mateo Rubistein" />
+    <meta name="description" content="Official website of Mateo Rubistein. Agent (cinema and fiction) Única Representaciones. Founder of the I+A Project (Intelligence & Attention)." />
     <meta name="author" content="Mateo Rubistein" />
-    <title>Mateo Rubistein || Actor</title>
+    <title>Mateo Rubistein | Fiction & I+A Project</title>
     <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
 
     <!-- Preload LCP Hero Image -->
@@ -26,18 +26,18 @@
     <link rel="alternate" hreflang="x-default" href="https://www.mateorubistein.com/" />
 
     <!-- Open Graph (Social Media) -->
-    <meta property="og:title" content="Mateo Rubistein || Actor" />
+    <meta property="og:title" content="Mateo Rubistein | Fiction & I+A Project" />
     <meta property="og:description"
-        content="Official website of the actor Mateo Rubistein. " />
+        content="Official website of Mateo Rubistein. Agent (cinema and fiction) Única Representaciones. Founder of the I+A Project (Intelligence & Attention)." />
     <meta property="og:image" content="https://www.mateorubistein.com/assets/img/inicio/MateoRubistein_Inicio.webp" />
     <meta property="og:url" content="https://www.mateorubistein.com/index-en.html" />
     <meta property="og:type" content="profile" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Mateo Rubistein || Actor" />
+    <meta name="twitter:title" content="Mateo Rubistein | Fiction & I+A Project" />
     <meta name="twitter:description"
-        content="Official website of the actor Mateo Rubistein." />
+        content="Official website of Mateo Rubistein. Agent (cinema and fiction) Única Representaciones. Founder of the I+A Project (Intelligence & Attention)." />
     <meta name="twitter:image" content="https://www.mateorubistein.com/assets/img/inicio/MateoRubistein_Inicio.webp" />
 
     <!-- Schema.org JSON-LD -->
@@ -48,7 +48,7 @@
       "name": "Mateo Rubistein",
       "alternateName": "Mateo Rubinstein",
       "jobTitle": "Actor",
-      "description": "Official website of the actor Mateo Rubistein. Projects, showreel, background and contact.",
+      "description": "Official website of Mateo Rubistein. Agent (cinema and fiction) Única Representaciones. Founder of the I+A Project (Intelligence & Attention).",
       "url": "https://www.mateorubistein.com/index-en.html",
       "image": "https://www.mateorubistein.com/assets/img/inicio/MateoRubistein_Inicio.webp",
       "sameAs": [
@@ -75,9 +75,17 @@
             overflow: hidden;
         }
 
+        .hero-cover-link {
+            display: block;
+            position: relative;
+            text-decoration: none !important;
+            color: inherit;
+            cursor: pointer;
+        }
+
         .hero-corner-signature {
             position: absolute;
-            bottom: 20px;
+            top: 22px;
             left: 24px;
             z-index: 2;
             pointer-events: none;
@@ -86,9 +94,9 @@
 
         .hero-corner-title {
             font-family: "Raleway", sans-serif;
-            font-size: clamp(0.85rem, 1.25vw, 1.05rem);
+            font-size: clamp(0.9rem, 1.3vw, 1.15rem);
             font-weight: 600;
-            letter-spacing: clamp(3px, 0.4vw, 4.5px);
+            letter-spacing: clamp(3px, 0.45vw, 5px);
             text-transform: uppercase;
             color: #111111;
             margin: 0;
@@ -96,14 +104,49 @@
             text-shadow: none;
         }
 
+        .hero-center-caption {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            max-width: 950px;
+            text-align: center;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .hero-center-title {
+            font-family: "Raleway", sans-serif;
+            font-size: clamp(1.6rem, 3.8vw, 3rem);
+            font-weight: 700;
+            letter-spacing: clamp(3px, 0.55vw, 8px);
+            text-transform: uppercase;
+            color: #111111;
+            margin: 0;
+            line-height: 1.25;
+            text-shadow: 0 2px 14px rgba(255, 255, 255, 0.7);
+            transition: transform 0.3s ease, letter-spacing 0.3s ease;
+        }
+
+        .hero-cover-link:hover .hero-center-title {
+            transform: scale(1.02);
+            letter-spacing: clamp(4px, 0.65vw, 10px);
+        }
+
         @media (max-width: 576px) {
             .hero-corner-signature {
-                bottom: 12px;
+                top: 14px;
                 left: 14px;
             }
 
             .hero-corner-title {
                 font-size: 0.82rem;
+                letter-spacing: 2.5px;
+            }
+
+            .hero-center-title {
+                font-size: 1.35rem;
                 letter-spacing: 2.5px;
             }
         }
@@ -125,9 +168,9 @@
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="index-en.html">Main Page</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="english/noticias.html">News</a>
                     </li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="english/bio.html">CV/Bio</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="english/bio.html">Fiction & Audiovisual</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="english/fotos.html">Photos</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="english/video.html">Video</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="english/video.html">I+A</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="english/contacto.html">Contact</a>
                     </li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="index.html"><img
@@ -143,23 +186,33 @@
     <header class="masthead">
     </header>
 
-    <!-- Editorial Cover Photo -->
+    <!-- Cover 1: Fiction & Audiovisual (Navigates to Bio) -->
     <div class="container-fluid p-0 hero-cover-container">
-
-        <a class="portfolio-box" href="assets/img/inicio/MateoRubistein_Inicio.webp">
-
+        <a class="hero-cover-link" href="english/bio.html" aria-label="Fiction & Audiovisual - Go to Bio">
             <div class="col-sm-12 col-md-12 col-lg-12 mood mood--big"
                 style="background: url(assets/img/inicio/MateoRubistein_Inicio.webp) 50% / cover no-repeat">
-
                 <br>
-
+            </div>
+            <div class="hero-corner-signature">
+                <h1 class="hero-corner-title">Mateo Rubistein</h1>
+            </div>
+            <div class="hero-center-caption">
+                <h2 class="hero-center-title">Fiction & Audiovisual</h2>
             </div>
         </a>
+    </div>
 
-        <!-- Editorial signature in bottom-left corner -->
-        <div class="hero-corner-signature">
-            <h1 class="hero-corner-title">Mateo Rubistein</h1>
-        </div>
+    <!-- Cover 2: I+A Project (Navigates to Video) -->
+    <div class="container-fluid p-0 hero-cover-container">
+        <a class="hero-cover-link" href="english/video.html" aria-label="I+A Project - Go to Video">
+            <div class="col-sm-12 col-md-12 col-lg-12 mood mood--big"
+                style="background: url(assets/img/inicio/MateoRubistein_Inicio.webp) 50% / cover no-repeat">
+                <br>
+            </div>
+            <div class="hero-center-caption">
+                <h2 class="hero-center-title">I+A Project</h2>
+            </div>
+        </a>
     </div>
 
 
@@ -399,36 +452,7 @@
         })();
     </script>
 
-    <!-- 2. Photos Section -->
-    <section class="home-photos-section">
-        <div class="container">
-            <div class="home-section-header">
-                <h2>Photos</h2>
-                <a href="english/fotos.html" class="home-section-view-all">
-                    See full gallery
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="5" y1="12" x2="19" y2="12"></line>
-                        <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                </a>
-            </div>
-            <div class="home-photos-grid">
-                <a class="portfolio home-photos-grid-item" href="assets/img/fotos/MATEO_RUBISTEIN1.jpg">
-                    <img src="assets/img/fotos/MATEO_RUBISTEIN1.jpg"
-                        alt="A picture of the actor Mateo Rubistein 1" />
-                </a>
-                <a class="portfolio home-photos-grid-item" href="assets/img/fotos/MATEO_RUBISTEIN2.jpg">
-                    <img loading="lazy" src="assets/img/fotos/MATEO_RUBISTEIN2.jpg"
-                        alt="A picture of the actor Mateo Rubistein 2" />
-                </a>
-                <a class="portfolio home-photos-grid-item" href="assets/img/fotos/MATEO_RUBISTEIN3.jpg">
-                    <img loading="lazy" src="assets/img/fotos/MATEO_RUBISTEIN3.jpg"
-                        alt="A picture of the actor Mateo Rubistein 3" />
-                </a>
-            </div>
-        </div>
-    </section>
+
 
     <!-- 3. Instagram -->
     <section class="home-instagram-section">
@@ -441,19 +465,7 @@
         </a>
     </section>
 
-    <!-- 4. Videos Tab -->
-    <section class="home-video-cta-section">
-        <a href="english/video.html" class="home-video-pill" aria-label="View videos of Mateo Rubistein">
-            <svg class="home-video-play-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <polygon points="6 4 20 12 6 20 6 4"></polygon>
-            </svg>
-            <span>Videos</span>
-            <svg class="home-video-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-        </a>
-    </section>
+
 
     <!-- Footer -->
     <footer class="bg-light py-5">
@@ -461,13 +473,10 @@
             <div class="row no-gutters">
                 <div class="small text-left text-muted col-lg-9">
                     <h6>
-                        Agent: <a class="color"
-                            href="mailto:casting@unicarepresentaciones.com">casting@unicarepresentaciones.com</a><br>
+                        Mateo Rubistein - Official Website<br>
+                        Única Representaciones: <a class="color" href="mailto:casting@unicarepresentaciones.com">casting@unicarepresentaciones.com</a><br>
                         (+34) 656 91 75 73<br>
-                        <em>Mateo Rubistein</em> Official Website. <br>
-
-
-
+                        I+A Project: <a class="color" href="mailto:mainstreamdevelop@gmail.com">mainstreamdevelop@gmail.com</a><br>
                     </h6>
                 </div>
                 <div class="col-lg-3 ">
